@@ -1,0 +1,2 @@
+
+print("https://forms.office.com/pages/responsepage.aspx?id=8pTDkfv8P0SrD2IabM6l9GGKzdFWVAdHma0yrgz2xvBURFlCUUlKQVJTUEk1UkwyQjExS0NFN1o3Vi4u&ref=blog.cads.ai&route=shorturl" == "https://forms.office.com/pages/responsepage.aspx?id=8pTDkfv8P0SrD2IabM6l9GGKzdFWVAdHma0yrgz2xvBURFlCUUlKQVJTUEk1UkwyQjExS0NFN1o3Vi4u&ref=blog.cads.ai&route=shorturl")
